@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZenView · Viewerul DICOM al ZenRIS · ZenMD</title>
+<meta name="description" content="Vizualizează examinări RM, CT, PET, mamografii, ecografii și ECG din ZenRIS. Explorează reconstrucții 3D, măsurători, comparații și secvențe interactive.">
+<meta name="theme-color" content="#080f21">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+
+<meta property="og:locale" content="ro_RO">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ZenRIS">
+<meta property="og:title" content="ZenView · Viewerul DICOM al ZenRIS · ZenMD">
+<meta property="og:description" content="Vizualizează examinări RM, CT, PET, mamografii, ecografii și ECG din ZenRIS. Explorează reconstrucții 3D, măsurători, comparații și secvențe interactive.">
+<meta property="og:url" content="https://zenris.ro/zenview/">
+<meta property="og:image" content="https://zenris.ro/assets/zenris-card.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ZenRIS · Sistem informatic de radiologie">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/zenmd.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/zenmd-180.png">
+
+<link rel="preload" href="/assets/geist-9b6f5ff4.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/zenview.css">
+<link rel="stylesheet" href="/assets/site.css">
+
+<script defer src="/assets/site.js"></script><script defer src="/assets/zenview.js"></script>
+
+
+<link rel="canonical" href="https://zenris.ro/zenview/"><link rel="stylesheet" href="/brand.css"></head>
+<body id="start" class="p-zenview" data-base="/">
+<a href="#continut" class="jump">Sari la conținut</a>
+<header class="shell"><div class="topline bound"><a class="identity" href="/" aria-label="ZenRIS, pagina de start"><span>Z</span><strong>ZenRIS<small>by ZenMD</small></strong></a>
+<nav class="globalnav" id="global" aria-label="Navigare principală"><a href="/">Produs</a><a href="/solutii/">Soluții</a><a href="/zenview/" class="is-here" aria-current="page">ZenView</a><a href="/tur/">Tur interactiv</a><a href="/contact/">Contact</a></nav>
+<div class="topact"><button id="sOpen" aria-label="Caută în site" title="Caută în site (Ctrl + K)"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg></button>
+<a href="https://ris.zenmd.ro/" class="demo-btn">Acces ZenRIS</a><button id="hamb" aria-label="Meniu" aria-controls="global" aria-expanded="false"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div></div><div class="subline"><div class="bound"><a class="viewer-parent" href="/#zenview"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 12h10"/></svg> ZenRIS</a><nav aria-label="În această pagină" class="chapters" id="local"><a href="#prezentare" aria-current="location">Prezentare</a>
+      <a href="#specialitati">Specialități</a>
+      <a href="#functii">Instrumente</a>
+      <a href="#serie">Cine</a>
+      <a href="#cad">CAD</a>
+      <a href="#flux">Flux ZenRIS</a>
+      <a href="#intrebari">Întrebări</a></nav><button class="shots-link" data-open="0"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 11-1.296-1.296a2.4 2.4 0 0 0-3.408 0L11 16"/><path d="M4 8a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2"/><circle cx="13" cy="7" r="1" fill="currentColor"/><rect x="8" y="2" width="14" height="14" rx="2"/></svg> Galerie <span>· 31</span></button></div></div></header>
+<main id="continut">
+  <section id="prezentare" class="hero night" aria-labelledby="titlu">
+    <div class="mesh" aria-hidden="true"></div>
+    <div class="wrap hero-grid">
+      <div class="intro">
+        <p class="eyebrow"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 12h10"/></svg> ZenRIS · Imagistică medicală</p>
+        <h1 id="titlu">ZenView</h1>
+        <p class="tagline">Viewerul DICOM intern al <a href="/"><strong>ZenRIS</strong></a></p>
+        <p class="lead">ZenView se folosește exclusiv în ZenRIS. Deschizi imaginile din lista de lucru, compari examinarea cu studiile anterioare și păstrezi seriile la vedere când redactezi raportul.</p>
+        <div class="cta">
+          <a class="primary" href="#specialitati">Explorează studiile</a>
+          <a class="play-link" href="#serie" data-play="rm"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z"/><circle cx="12" cy="12" r="10"/></svg> Redă seria RM</a>
+        </div>
+      </div>
+      <figure class="showcase" aria-label="Capturi ZenView" aria-roledescription="carusel">
+        <button class="screen" id="hero-open" aria-label="Mărește captura" data-open="0">
+          <img class="source" id="hero-img" data-title="Reconstrucție multiplanară și 3D" src="/assets/imagini/primary4.webp" width="1590" height="1032" alt="ZenView cu trei secțiuni RM în plan axial, coronal și sagital, alături de volumul cerebral 3D.">
+          <span class="expand"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></span>
+        </button>
+        <figcaption class="hero-caption">
+          <span class="counter"><b id="num">01</b> / 06</span>
+          <span id="caption" aria-live="polite">Reconstrucție multiplanară și 3D</span>
+          <div class="arrows">
+            <button type="button" class="circle" data-move="-1" aria-label="Captura precedentă"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg></button>
+            <button type="button" class="circle" data-move="1" aria-label="Captura următoare"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+          </div>
+        </figcaption>
+        <div class="preview-strip" role="group" aria-label="Capturi reprezentative"></div>
+      </figure>
+    </div>
+  </section>
+  <section class="section wrap" id="specialitati" aria-labelledby="spec-title">
+    <p class="eyebrow">Specialități și examinări</p>
+    <h2 id="spec-title">De la secțiuni CT la trasee ECG</h2>
+    <div class="tabs" role="group" aria-label="Alege examinarea">
+      <button aria-pressed="true" aria-controls="spec0">PET/RM</button>
+      <button aria-pressed="false" aria-controls="spec1">CT</button>
+      <button aria-pressed="false" aria-controls="spec2">RM</button>
+      <button aria-pressed="false" aria-controls="spec3">Mamografie</button>
+      <button aria-pressed="false" aria-controls="spec4">Radiografie</button>
+      <button aria-pressed="false" aria-controls="spec5">Ecografie</button>
+      <button aria-pressed="false" aria-controls="spec6">ECG</button>
+    </div>
+    <div class="study">
+      <figure class="example">
+        <button class="screen" id="case-open" data-open="7" aria-label="Mărește captura examinării">
+          <img id="study-img" width="1720" height="1060" alt="">
+          <span class="expand"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></span>
+        </button>
+        <figcaption><span id="study-caption" aria-live="polite"></span><button class="text-btn" id="case-link" data-open="7">Mărește <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></button></figcaption>
+      </figure>
+      <div class="readings">
+        <article id="spec0">
+          <p>Medicină nucleară</p><h3>Fuziune PET cu CT sau RM</h3>
+          <p>Suprapui semnalul PET peste imaginile anatomice dintr-o serie compatibilă. Păstrezi imaginea de referință alături și schimbi paleta de culori a suprapunerii.</p>
+          <p>Aici, harta PET este simulată pe un atlas cerebral RM. Alege o paletă pentru a compara aceeași secțiune.</p>
+          <div class="variants"><button data-shot="7">Violet și auriu</button><button data-shot="8">Culori calde</button></div>
+        </article>
+        <article id="spec1" hidden>
+          <p>Tomografie computerizată</p><h3>O secțiune, mai multe ferestre</h3>
+          <p>Schimbi fereastra pentru plămân, os sau țesuturi moi. În regiunea de interes (ROI) citești aria și valorile de atenuare în unități Hounsfield (HU).</p>
+          <p>În exemplul toracic sintetic vezi raportul de doză lângă imagine. Compară ferestrele disponibile și deschide meniul de reconstrucție multiplanară (MPR).</p>
+          <div class="variants"><button data-shot="13">ROI și doză</button><button data-shot="14">Ferestre CT</button><button data-shot="15">Meniu MPR</button></div>
+        </article>
+        <article id="spec2" hidden>
+          <p>Rezonanță magnetică</p><h3>Aceeași regiune în T1 și T2</h3>
+          <p>Compari secvențele axiale și urmărești pe imaginile sagitale și coronale unde trece planul selectat. Liniile colorate păstrează reperul în fiecare panou.</p>
+          <p>Alege CPR pentru a urmări traseul portocaliu din secțiunea axială. În dreapta jos vezi reconstrucția de-a lungul acestei curbe.</p>
+          <div class="variants"><button data-shot="1">Grilă T1 / T2</button><button data-shot="2">Lupă</button><button data-shot="0">MPR și 3D</button><button data-shot="22">CPR</button><button data-shot="23">6 secțiuni</button></div>
+        </article>
+        <article id="spec3" hidden>
+          <p>Imagistică mamară</p><h3>Patru incidențe, o singură grilă</h3>
+          <p>Protocolul MG așază proiecțiile craniocaudale (CC) și mediolaterale oblice (MLO) în perechi dreapta–stânga. Poți sincroniza mărirea și deplasarea imaginilor.</p>
+          <p>Poți consulta și marcajele asociate fiecărei proiecții, dacă studiul conține un raport CAD SR compatibil.</p>
+          <div class="variants"><button data-shot="10">CC și MLO</button><button data-shot="11">Protocol MG</button><button data-shot="12">Sincronizare</button><a href="#cad"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/><path d="m16 16-1.9-1.9"/></svg> Exemplu CAD</a></div>
+        </article>
+        <article id="spec4" hidden>
+          <p>Radiografie digitală</p><h3>Imaginea și documentele studiului</h3>
+          <p>Pe o radiografie calibrată măsori distanțe și unghiuri. În studiul toracic poți deschide documentul PDF lângă imagine sau poți citi separat raportul structurat DICOM SR.</p>
+          <p>În exemplul de antebraț, distanța măsurată apare pe imagine, lângă segmentul trasat.</p>
+          <div class="variants"><button data-shot="20">Torace și PDF</button><button data-shot="21">Raport SR</button><button data-shot="19">Antebraț</button></div>
+        </article>
+        <article id="spec5" hidden>
+          <p>Ecografie</p><h3>Mișcarea, cadru cu cadru</h3>
+          <p>Deschizi o secvență ecografică DICOM multiframe și o redai în modul Cine. Oprești secvența la cadrul dorit și revii la imaginea precedentă pentru comparație.</p>
+          <p>În seria sintetică de mai jos poți urmări cele 20 de cadre la viteze diferite.</p>
+          <div class="variants"><a href="#serie" data-play="us"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z"/><circle cx="12" cy="12" r="10"/></svg> Redă ecografia</a></div>
+        </article>
+        <article id="spec6" hidden>
+          <p>Cardiologie</p><h3>Traseul în 12 derivații</h3>
+          <p>Așezi două înregistrări ECG alături, reglezi viteza și sensibilitatea, apoi alegi filtrul de frecvență. În exemplu, semnalele A și B au ritmuri diferite.</p>
+          <p>Selectează „Intervale” pentru a vedea reperele pentru măsurarea intervalelor pe derivația II și valorile RR, QT și QTc calculate pe semnalul sintetic.</p>
+          <div class="variants"><button data-shot="25">Comparație</button><button data-shot="17">12 derivații</button><button data-shot="30">Intervale</button><button data-shot="26">Filtre Hz</button><button data-shot="18">Măsurători</button><button data-shot="27">Imprimare</button></div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="section light" id="functii" aria-labelledby="tools-title">
+    <div class="wrap">
+      <p class="eyebrow">Funcții ZenView</p>
+      <div class="tools-head">
+        <h2 id="tools-title">Analiza imaginilor</h2>
+        <a class="text-btn" href="#catalog"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg> Caută un instrument</a>
+      </div>
+      <div class="tools-grid">
+        <div class="tool-list" aria-label="Alege funcția ilustrată">
+          <div class="tool">
+            <button aria-expanded="true" aria-controls="text1"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg> Afișarea seriilor <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <p id="text1">Alegi o grilă sau aplici un protocol de afișare. Legi derularea seriilor compatibile ca să urmărești același nivel în două secvențe. Liniile de referință arată unde se intersectează secțiunile din planuri diferite.</p>
+          </div>
+          <div class="tool">
+            <button aria-expanded="false" aria-controls="text2"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> Zoom și contrast <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <p id="text2">Alegi o presetare de contrast sau reglezi manual lățimea și centrul ferestrei. Poți deplasa, roti și oglindi imaginea. Lupa mărește zona aleasă și păstrează restul secțiunii la scara inițială.</p>
+          </div>
+          <div class="tool">
+            <button aria-expanded="false" aria-controls="text3"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z"/><path d="m14.5 12.5 2-2"/><path d="m11.5 9.5 2-2"/><path d="m8.5 6.5 2-2"/><path d="m17.5 15.5 2-2"/></svg> Măsurători și adnotări <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <p id="text3">Măsori distanțe, unghiuri și arii. Delimitezi o regiune de interes (ROI) pentru a vedea valorile de intensitate sau marchezi un detaliu cu o săgeată.</p>
+          </div>
+          <div class="tool">
+            <button aria-expanded="false" aria-controls="text4"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></svg> Reconstrucții MPR <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <p id="text4">Urmărești aceeași structură în plan axial, coronal și sagital. Poți orienta planul oblic și regla grosimea stratului pentru proiecții de intensitate maximă (MIP), minimă (MinIP) sau medie.</p>
+          </div>
+          <div class="tool">
+            <button aria-expanded="false" aria-controls="text5"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg> Vizualizare 3D <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <p id="text5">Dintr-o serie volumetrică obții o reprezentare 3D. Rotești volumul, îl mărești și alegi o presetare de afișare pentru a examina relațiile spațiale dintre structuri.</p>
+          </div>
+        </div>
+        <figure class="example">
+          <button class="screen" id="example-open" data-open="1" aria-label="Mărește exemplul selectat">
+            <img class="source" data-title="Patru serii RM în grilă" src="/assets/imagini/grid.webp" width="1920" height="1080" alt="Patru serii RM în grilă, cu secțiuni axiale T1 și T2, sagitală T1 și coronală T2.">
+            <img class="source" data-title="Lupă pe secțiunea T2" src="/assets/imagini/loupe.webp" width="1792" height="1100" alt="Două secțiuni axiale T1 și T2 la același nivel, cu lupa activă pe imaginea din dreapta.">
+            <img class="source" data-title="Distanță și regiune de interes" src="/assets/imagini/measure.webp" width="1920" height="1080" alt="Instrumentele de măsurare din ZenView, cu o distanță și o regiune eliptică pe secțiunea sagitală.">
+            <img class="source" data-title="Trei planuri ortogonale" src="/assets/imagini/planes.webp" width="1920" height="1140" alt="Reconstrucție MPR cu secțiuni axiale, coronale și sagitale alăturate în ZenView.">
+            <img class="source" data-title="Volum cerebral 3D" src="/assets/imagini/volume.webp" width="1590" height="1032" alt="Volum cerebral 3D al atlasului demonstrativ, rotit în ZenView pentru vedere laterală.">
+            <span class="expand"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></span>
+          </button>
+          <figcaption><span id="example-title" aria-live="polite">Patru serii RM în grilă</span><button class="text-btn" id="example-link" data-open="1">Mărește <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></button></figcaption>
+        </figure>
+      </div>
+      <div class="catalog" id="catalog">
+        <div class="catalog-head">
+          <h3>Instrumente pe specialități</h3>
+          <div class="search-tools">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg> <input id="find" type="search" aria-label="Caută în catalogul de instrumente" placeholder="Caută Cobb, ECG, CPR…" autocomplete="off">
+            <button type="button" class="erase" hidden aria-label="Șterge căutarea"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+          </div>
+        </div>
+        <p id="found" role="status"></p>
+        <div class="catalog-grid">
+          <details id="instrument-1">
+            <summary><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 10c.7-.7 1.69 0 2.5 0a2.5 2.5 0 1 0 0-5 .5.5 0 0 1-.5-.5 2.5 2.5 0 1 0-5 0c0 .81.7 1.8 0 2.5l-7 7c-.7.7-1.69 0-2.5 0a2.5 2.5 0 0 0 0 5c.28 0 .5.22.5.5a2.5 2.5 0 1 0 5 0c0-.81-.7-1.8 0-2.5Z"/></svg> Ortopedie și coloană <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>
+            <p>Pentru coloană ai unghiul Cobb, unghiul vertebral și etichetarea vertebrelor. Pentru membre poți alege goniometria, distanța TT–TG, unghiurile pentru osteotomia tibială înaltă (HTO), diferența de înălțime și instrumentul pentru picior plat.</p><button class="text-btn" data-open="3">Vezi meniul de măsurători <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></button>
+          </details>
+          <details id="instrument-2">
+            <summary><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 12h10"/></svg> Contururi, arii și volume <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>
+            <p>Măsori distanțe și unghiuri sau urmărești un contur cu o polilinie, un poligon închis ori un desen liber. Elipsa și dreptunghiul delimitează regiuni de interes (ROI). Poți citi aria, intensitatea și, pentru CT, valorile în unități Hounsfield. Ai instrumente pentru volum, calibrare, text și săgeți.</p><button class="text-btn" data-open="13">Vezi statisticile ROI din CT <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></button>
+          </details>
+          <details id="instrument-3">
+            <summary><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/><path d="M3.22 13H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"/></svg> Cardiologie și ecocardiografie <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>
+            <p>Pe imagini compatibile poți măsura raportul cardiotoracic (CTR), marca o regiune miocardică sau urmări curba timp–intensitate. Instrumentul Cardiac Volume estimează volumul pe baza conturului și a unei axe, împărțind forma în 20 de segmente. Pentru acest instrument nu este confirmată metoda Simpson biplană.</p><button class="text-btn" data-open="3">Vezi instrumentul Cardiac Volume <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></button>
+          </details>
+          <details id="instrument-4">
+            <summary><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"/></svg> ECG, intervale și frecvență cardiacă <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>
+            <p>Poți măsura amplitudinea în mV, durata în secunde, frecvența cardiacă în bătăi pe minut și axa QRS. La plasarea reperelor pentru QT, viewerul afișează RR, QT și QTc. Corecția QT folosește formula Bazett. Pentru comparație așezi alături două trasee cu aceeași viteză și aceeași sensibilitate.</p><button class="text-btn" data-open="30">Vezi reperele RR, QT și QTc <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></button>
+          </details>
+          <details id="instrument-5">
+            <summary><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 5H3"/><path d="M12 19H3"/><path d="M14 3v4"/><path d="M16 17v4"/><path d="M21 12h-9"/><path d="M21 19h-5"/><path d="M21 5h-7"/><path d="M8 10v4"/><path d="M8 12H3"/></svg> Filtre și imprimare ECG <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>
+            <p>Reglezi viteza traseului, sensibilitatea și dispunerea derivațiilor. Pentru semnalul din exemplu, eșantionat la 500 Hz, meniul oferă filtre de 20, 40, 100, 150 și 250 Hz. Comanda ECG Print pregătește traseul pentru imprimare. Setările includ grila, calitatea și formatul datei și orei.</p><button class="text-btn" data-open="27">Vezi meniul de imprimare <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></button>
+          </details>
+          <details id="instrument-6">
+            <summary><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.5 10.5 15 9"/><path d="M4 4v15a1 1 0 0 0 1 1h15"/><path d="M4.293 19.707 6 18"/><path d="m9 15 1.5-1.5"/></svg> MPR curbat, oblic și dentar <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>
+            <p>În reconstrucția curbată (CPR sau Curved MPR) trasezi o linie prin mai multe puncte pe o secțiune și închei cu dublu clic. ZenView desfășoară structurile de pe traseu în alt panou. Pentru un plan înclinat folosești MPR oblic, iar pentru arcada dentară ai modul Dental MPR.</p><button class="text-btn" data-open="22">Vezi traseul și reconstrucția CPR <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></button>
+          </details>
+          <details id="instrument-7">
+            <summary><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></svg> Fuziune PET, CT și RM <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>
+            <p>Păstrezi imaginea anatomică de referință și alegi paleta de culori pentru seria suprapusă. Suprapunerea necesită serii cu geometrie compatibilă. În această configurație, comanda Fusion acceptă CT, RM și PET (PT). Seriile NM nu sunt incluse în selecția de fuziune.</p><button class="text-btn" data-open="7">Vezi exemplul PET/RM simulat <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></button>
+          </details>
+          <details id="instrument-8">
+            <summary><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3Z"/><path d="m6.2 5.3 3.1 3.9"/><path d="m12.4 3.4 3.1 4"/><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg> Serii dinamice și construcție 4D <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>
+            <p>Pentru achiziții compatibile, cu mai multe faze temporale, meniul 4D Tools oferă comenzi pentru construirea seriei și afișarea cursorului temporal. Acesta permite parcurgerea fazelor. Captura prezintă comenzile, pe două serii statice.</p><button class="text-btn" data-open="9">Vezi opțiunile 4D <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></button>
+          </details>
+          <details id="instrument-9">
+            <summary><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 13 5.223 3.482a.5.5 0 0 0 .777-.416V7.87a.5.5 0 0 0-.752-.432L16 10.5"/><rect x="2" y="6" width="14" height="12" rx="2"/></svg> Chirurgie, endoscopie și video <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>
+            <p>Pentru o înregistrare operatorie sau endoscopică arhivată ca video DICOM, selectezi seria video din studiu. Redarea depinde de formatul fișierului și de codecurile acceptate de browser. Secvențele multiframe de ecografie se parcurg separat, cu funcția Cine.</p><button class="text-btn" data-open="16">Vezi un exemplu multiframe <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></button>
+          </details>
+          <details id="instrument-10">
+            <summary><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></svg> Oftalmologie <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>
+            <p>Pentru obiecte DICOM oftalmologice compatibile, ZenView citește datele de keratometrie, lungimea axială și informațiile despre puterea lentilei intraoculare. Valorile și lateralitatea provin din datele transmise de aparat.</p>
+          </details>
+          <details id="instrument-11">
+            <summary><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18h8"/><path d="M3 22h18"/><path d="M14 22a7 7 0 1 0 0-14h-1"/><path d="M9 14h2"/><path d="M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2Z"/><path d="M12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3"/></svg> Anatomie patologică digitală <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>
+            <p>O lamă digitalizată în format DICOM WSI (Whole Slide Imaging) poate conține mai multe niveluri de mărire. La navigare, viewerul solicită fragmentele corespunzătoare regiunii și nivelului ales. Sunt necesare obiecte WSI compatibile în arhivă.</p>
+          </details>
+          <details id="instrument-12">
+            <summary><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M3 15h18"/><path d="M9 3v18"/><path d="M15 3v18"/></svg> Grile și montaj de secțiuni <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>
+            <p>Multi image afișează mai multe secțiuni ale aceleiași serii, de exemplu șase imagini într-o grilă 2 × 3. Overview oferă dispuneri până la 4 × 4. Modul separat Montage pentru compunerea unei imagini noi nu este activ în bara de instrumente curentă.</p><button class="text-btn" data-open="23">Vezi cele șase secțiuni RM <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></button>
+          </details>
+          <details id="instrument-13">
+            <summary><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg> Protocoale și sincronizare <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>
+            <p>Protocolul de afișare (Hanging Protocol) stabilește dispunerea seriilor la deschiderea studiului. Poți schimba protocolul, lega derularea seriilor compatibile și sincroniza contrastul, paleta de culori, deplasarea sau zoomul. Pentru secvențe multiframe poți sincroniza și redarea.</p><button class="text-btn" data-open="12">Vezi opțiunile de sincronizare <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></button>
+          </details>
+          <details id="instrument-14">
+            <summary><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/></svg> Spațiu de lucru și monitoare <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>
+            <p>În meniul Hanging Protocol poți reține contrastul, mărirea și poziția imaginii. Cu Save workspace state salvezi dispunerea pentru a relua studiul. Configurarea protocoalelor comune revine administratorului autorizat. Poți deschide imaginile pe un monitor și raportul ZenRIS pe altul.</p><button class="text-btn" data-open="24">Vezi salvarea spațiului de lucru <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></button>
+          </details>
+          <details id="instrument-15">
+            <summary><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2h-4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V8"/><path d="M16.706 2.706A2.4 2.4 0 0 0 15 2v5a1 1 0 0 0 1 1h5a2.4 2.4 0 0 0-.706-1.706z"/><path d="M5 7a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h8a2 2 0 0 0 1.732-1"/></svg> Documente DICOM și non-DICOM <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>
+            <p>Etichetele DICOM descriu achiziția. În lista seriilor poți găsi rapoarte structurate SR, PDF-uri încapsulate și imagini Secondary Capture. Viewerul poate citi și conținut non-DICOM asociat studiului, cum ar fi documente sau materiale video compatibile puse la dispoziție de arhivă.</p><button class="text-btn" data-open="20">Vezi radiografia și PDF-ul <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></button>
+          </details>
+          <details id="instrument-16">
+            <summary><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z"/></svg> Imagini-cheie și stări de prezentare <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>
+            <p>O selecție de imagini-cheie (Key Object Selection sau KOS) face trimitere la cadrele relevante. O stare de prezentare în tonuri de gri (GSPS) poate descrie afișarea și adnotările. ZenView citește obiectele compatibile existente în PACS. Salvarea altor selecții și stări în PACS este dezactivată în acest flux.</p>
+          </details>
+          <details id="instrument-17">
+            <summary><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/></svg> Segmentări și suprapuneri DICOM <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>
+            <p>Un contur ROI desenat pentru măsurare rămâne în sesiune. Pentru rezultate existente în PACS, ZenView poate citi obiecte de segmentare DICOM SEG, contururi RTSTRUCT și suprapuneri grafice DICOM Overlay compatibile. Crearea și salvarea segmentărilor 2D sau 3D în PACS sunt dezactivate.</p><button class="text-btn" data-open="3">Vezi un exemplu de măsurare ROI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></button>
+          </details>
+          <details id="instrument-18">
+            <summary><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/><path d="m16 16-1.9-1.9"/></svg> Mamografie, CAD și rezultate AI <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>
+            <p>Marcajele de pe mamografii provin dintr-un raport Mammography CAD SR asociat proiecțiilor. Rezultatele unei analize externe pot fi consultate când sunt furnizate în formate compatibile, de exemplu SR, PDF sau Secondary Capture. Interpretarea rămâne la medic. Acest flux nu oferă editarea și retrimiterea către un algoritm AI în timp real.</p><button class="text-btn" data-open="28">Vezi marcajele demonstrative <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></button>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="night section demo" id="serie" aria-labelledby="demo-title">
+    <div class="wrap demo-grid">
+      <div class="demo-copy">
+        <p class="eyebrow"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M7 3v18"/><path d="M3 7.5h4"/><path d="M3 12h18"/><path d="M3 16.5h4"/><path d="M17 3v18"/><path d="M17 7.5h4"/><path d="M17 16.5h4"/></svg> Modul Cine</p>
+        <h2 id="demo-title">Redare cadru cu cadru</h2>
+        <div class="cine-tabs" role="group" aria-label="Seria demonstrativă">
+          <button data-serie="rm" aria-pressed="true">RM cerebral</button>
+          <button data-serie="us" aria-pressed="false">Ecografie</button>
+        </div>
+        <p id="cine-text">Parcurge cele 55 de secțiuni axiale T1 ale atlasului cerebral. Trage cursorul pentru a te opri la nivelul dorit.</p>
+        <p class="note"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg> <span>Redare demonstrativă din capturi ZenView2, fără date de pacient. Viteza este reglabilă.</span></p>
+      </div>
+      <div class="player">
+        <img id="frame" width="1120" height="738" src="/assets/imagini/rm-27.webp" alt="Secțiunea axială 27 din seria RM demonstrativă.">
+        <div class="controls">
+          <button id="play" class="circle" aria-label="Redă seria"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"/></svg><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="14" y="3" width="5" height="18" rx="1"/><rect x="5" y="3" width="5" height="18" rx="1"/></svg></button>
+          <button id="prev" aria-label="Cadrul precedent"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.971 4.285A2 2 0 0 1 21 6v12a2 2 0 0 1-3.029 1.715l-9.997-5.998a2 2 0 0 1-.003-3.432z"/><path d="M3 20V4"/></svg></button>
+          <input type="range" min="1" max="55" value="27" id="scrub" aria-label="Secțiune axială">
+          <button id="next" aria-label="Cadrul următor"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 4v16"/><path d="M6.029 4.285A2 2 0 0 0 3 6v12a2 2 0 0 0 3.029 1.715l9.997-5.998a2 2 0 0 0 .003-3.432z"/></svg></button>
+          <output for="scrub" id="position" aria-live="off">27 / 55</output>
+          <button id="speed" aria-label="Viteză de redare 1×. Schimbă viteza">1×</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="light section" id="cad" aria-labelledby="cad-title">
+    <div class="wrap compare-grid">
+      <div>
+        <p class="eyebrow">Mamografie</p>
+        <h2 id="cad-title">Marcajele CAD pe imaginile de referință</h2>
+        <p>Pe proiecțiile din stânga, două asteriscuri indică pozițiile transmise prin raportul Mammography CAD SR. Ascunde marcajele pentru a compara aceleași imagini, la aceeași scară.</p>
+        <button id="cad-toggle" aria-pressed="true" aria-controls="cad-img"><span class="switch" aria-hidden="true"></span> Afișează marcajele CAD</button>
+        <p class="fine">Raportul și pozițiile marcajelor sunt simulate. Acest exemplu arată cum afișează ZenView rezultatele primite de la un sistem extern.</p>
+      </div>
+      <figure class="example">
+        <button class="screen" id="cad-open" data-open="28" aria-label="Mărește mamografia">
+          <img id="cad-img" alt="" width="1920" height="1140">
+          <span class="expand"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></span>
+        </button>
+        <figcaption><span id="cad-label" aria-live="polite"></span><button class="text-btn" id="cad-link" data-open="28">Mărește <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></button></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="section wrap" id="flux" aria-labelledby="flux-title">
+    <p class="eyebrow">Flux de lucru</p>
+    <h2 id="flux-title">De la lista de lucru la raport</h2>
+    <div class="steps">
+      <article>
+        <div class="step-top"><span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></svg></span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+        <h3>Deschizi studiul</h3>
+        <p>În lista de lucru ZenRIS cauți pacientul sau numărul examinării și filtrezi după modalitate și perioadă. Selectezi studiul și apeși <b>ZenView</b>.</p>
+      </article>
+      <article>
+        <div class="step-top"><span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M12 3v18"/></svg></span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></div>
+        <h3>Compari imaginile</h3>
+        <p>Alegi o examinare anterioară din istoricul pacientului, apoi așezi seriile în panouri alăturate. Poți salva dispunerea pentru a relua studiul.</p>
+      </article>
+      <article>
+        <div class="step-top"><span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18.226 5.226-2.52-2.52A2.4 2.4 0 0 0 14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-.351"/><path d="M21.378 12.626a1 1 0 0 0-3.004-3.004l-4.01 4.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"/><path d="M8 18h1"/></svg></span></div>
+        <h3>Redactezi raportul</h3>
+        <p>Din editorul de raportare deschizi imaginile într-o fereastră separată. Poți păstra studiul pe un monitor și raportul ZenRIS pe celălalt.</p>
+      </article>
+    </div>
+  <div class="related"><a href="/#raportare" class="sub-link">Descoperă raportarea în ZenRIS</a></div></section>
+  <section id="utilizari" class="section wrap uses" aria-labelledby="use-title">
+    <div>
+      <p class="eyebrow">Acces în ZenRIS</p>
+      <h2 id="use-title">Cine consultă studiul</h2>
+      <div class="cases">
+        <article><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 2v2"/><path d="M5 2v2"/><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"/><path d="M8 15a6 6 0 0 0 12 0v-3"/><circle cx="20" cy="10" r="2"/></svg><h3>Medicul radiolog</h3><p>Din raportare deschide imaginile și consultă istoricul din aceeași arhivă PACS. Consemnează în raport măsurătorile și observațiile relevante.</p></article>
+        <article><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/></svg><h3>Tehnicianul</h3><p>Verifică seriile primite în arhivă, numărul de imagini și orientarea lor. Poate consulta etichetele DICOM ale achiziției din bara de instrumente.</p></article>
+        <article><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg><h3>Medicul pe mobil</h3><p>Consultă imaginile din fișa pacientului în ZenRIS Mobil. Pe telefon și tabletă, comenzile se adaptează spațiului disponibil. Pentru interpretare se aplică regulile instituției privind stațiile de lucru validate.</p></article>
+        <article><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg><h3>Acces și audit</h3><p>ZenRIS verifică accesul utilizatorului la studiu și activarea viewerului pentru instituție. La deschidere, jurnalul de audit consemnează utilizatorul și examinarea accesată.</p></article>
+      </div>
+    </div>
+    <figure class="mobile">
+      <button class="phone" data-open="6" aria-label="Mărește captura ZenView pe mobil"><img class="source" data-title="ZenView pe mobil" src="/assets/imagini/mobile1.webp" width="828" height="1692" alt="Interfața mobilă ZenView cu secțiune sagitală RM, miniaturi și bară de instrumente."></button>
+      <figcaption><button class="text-btn" data-open="6">ZenView pe mobil <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></button></figcaption>
+    </figure>
+  </section>
+  <section class="section night exchange" id="arhiva" aria-labelledby="exchange-title">
+    <div class="wrap">
+      <p class="eyebrow"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 14 1.5-2.9A2 2 0 0 1 9.24 10H20a2 2 0 0 1 1.94 2.5l-1.54 6a2 2 0 0 1-1.95 1.5H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H18a2 2 0 0 1 2 2v2"/></svg> Arhiva de imagini</p>
+      <h2 id="exchange-title">Import, descărcare și partajare în ZenRIS</h2>
+      <div class="exchange-grid">
+        <article><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-1"/><path d="M2 13h10"/><path d="m9 16 3-3-3-3"/></svg> <h3>Import pentru comparație</h3>
+          <p>În fișa pacientului adaugi fișiere DICOM, o arhivă ZIP sau un folder de pe CD/DVD. Studiile importate pentru comparație apar în istoric, fără să creeze poziții noi în lista de lucru.</p>
+        </article>
+        <article><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg> <h3>Descărcare DICOM</h3>
+          <p>Selectezi în lista de lucru unul sau mai multe studii cu imagini. Comanda de descărcare pregătește arhivele ZIP. Pentru anonimizare, utilizatorii cu permisiunea dedicată folosesc administrarea PACS.</p>
+        </article>
+        <article><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 17H7A5 5 0 0 1 7 7h2"/><path d="M15 7h2a5 5 0 1 1 0 10h-2"/><line x1="8" x2="16" y1="12" y2="12"/></svg> <h3>Acces prin link</h3>
+          <p>Generezi un link pentru examinarea selectată. Poți consulta data expirării și numărul de utilizări sau poți revoca accesul din aceeași fereastră.</p>
+        </article>
+      </div>
+      <p class="exchange-note"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg> Acțiunile disponibile depind de rol, de instituție și de drepturile asupra studiului.</p>
+    </div>
+  </section>
+  <section class="light section" id="intrebari" aria-labelledby="faq-title">
+    <div class="wrap faq">
+      <div><p class="eyebrow">Informații practice</p><h2 id="faq-title">Întrebări frecvente</h2></div>
+      <div>
+        <details><summary>Cum deschid un studiu în ZenView? <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>
+          <p>Selectează examinarea din lista de lucru și apasă ZenView în panoul studiului. În spațiul de lucru al medicului sau al tehnicianului, poți folosi și tasta <kbd>V</kbd> când panoul este activ. Din raportare, butonul ZenView deschide imaginile într-o fereastră nouă.</p></details>
+        <details><summary>Trebuie să instalez o aplicație pe calculator? <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>
+          <p>ZenView se deschide în browser, din sesiunea ZenRIS. Instituția trebuie să aibă viewerul activat, iar contul tău trebuie să aibă acces la studiu.</p></details>
+        <details><summary>Ce examinări pot compara? <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>
+          <p>Poți compara seriile din studiul curent. Istoricul din viewer include examinările disponibile ale aceluiași pacient din aceeași arhivă PACS a instituției, inclusiv studiile importate pentru comparație. ZenRIS trimite către viewer cel mult 50 de studii din acest istoric, începând cu cele mai recente.</p></details>
+        <details><summary>De ce unele instrumente nu apar pentru fiecare serie? <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>
+          <p>Instrumentele depind de imaginile și informațiile DICOM disponibile. De exemplu, reconstrucțiile MPR și 3D necesită secțiuni cu geometrie compatibilă, iar măsurătorile în milimetri necesită o scară cunoscută.</p></details>
+        <details><summary>Unde aleg examinarea anterioară? <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>
+          <p>În bara de miniaturi apar studiile pe care ZenRIS le transmite pentru pacientul curent. Protocolul de afișare stabilește dispunerea seriilor. Pentru comparație alegi studiul anterior relevant. Căutarea după pacient, modalitate și interval de date se face în lista de lucru ZenRIS.</p></details>
+        <details><summary>Pot păstra dispunerea imaginilor? <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>
+          <p>Da. În meniul Hanging Protocol alegi <b>Save workspace state</b>. La redeschiderea studiului poți regăsi spațiul salvat. Aceasta este o preferință de afișare separată de raportul medical și de obiectele DICOM din arhivă.</p>
+          <button class="text-btn" data-open="24">Vezi comanda de salvare <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></button></details>
+        <details><summary>Ce pot imprima, exporta sau partaja? <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>
+          <p>În ZenView găsești imprimarea panoului activ, a panourilor ocupate și opțiunea ECG Print pentru trasee. În ZenRIS ai descărcarea DICOM în ZIP și partajarea prin link, conform permisiunilor. Fluxul intern nu oferă inscripționare pe disc, export direct JPEG, PNG, BMP, TIFF sau MP4 ori imprimare DICOM din viewer.</p></details>
+        <details><summary>Se salvează măsurătorile și segmentările în PACS? <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>
+          <p>Măsurătorile sunt instrumente de lucru în sesiunea de vizualizare. Consemnezi valorile relevante în raportul ZenRIS. În acest flux, viewerul nu salvează în PACS stări de prezentare, selecții de imagini-cheie sau segmentări SEG și RTSTRUCT.</p></details>
+        <details><summary>Ce se întâmplă cu imaginile originale? <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>
+          <p>În sesiunea de vizualizare, reglajele, măsurătorile și reconstrucțiile nu suprascriu imaginile din arhivă. ZenRIS înregistrează în jurnalul de audit deschiderea studiului și păstrează raportul în modulul de raportare.</p></details>
+        <details><summary>Ce date au fost folosite pentru demonstrație? <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary>
+          <p>Capturile provin din ZenView2. Studiile folosesc un atlas cerebral și date sintetice. Harta PET, semnalele ECG și marcajele CAD sunt simulate. Mamografia demonstrativă folosește o fereastră de contrast explicită. Exemplele ilustrează interfața și nu reprezintă o validare clinică.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+<section class="invite"><div class="bound"><div><h2>Lucrezi deja în ZenRIS?</h2><p>Deschide aplicația și autentifică-te cu contul instituției tale.</p></div><a href="https://ris.zenmd.ro/" class="solid">Acces ZenRIS</a></div></section><footer class="end"><div class="bound"><div class="end-grid">
+ <div><a class="identity" href="/" aria-label="ZenRIS, pagina de start"><span>Z</span><strong>ZenRIS<small>by ZenMD</small></strong></a><p>Sistem informatic de radiologie</p><a class="mail" href="mailto:hello@zenmd.ro"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg> hello@zenmd.ro</a></div>
+ <div><b>ZenRIS</b><a href="/#flux">Flux clinic</a><a href="/#module">Funcții</a><a href="/#integrari">Integrări</a><a href="/#siguranta">Securitate</a></div><div><b>Descoperă</b><a href="/solutii/">Soluții</a><a href="/zenview/">ZenView</a><a href="/tur/">Tur interactiv</a><a href="/solutii/#intrebari">Întrebări frecvente</a></div><div><b>Contact</b><a href="/contact/">Solicită o demonstrație</a><a href="/contact/?interes=licente">Licențiere</a><a href="https://ris.zenmd.ro/">Acces ZenRIS</a><a href="https://zenmd.ro/">Despre ZenMD</a></div></div><p class="notice">Capturile ZenRIS folosesc date fictive și studii de referință. Funcțiile disponibile depind de configurare și de drepturile utilizatorului.</p>
+ <div class="end-links"><span>© 2026 ZenMD</span><a href="/confidentialitate/" class="">Confidențialitate</a><a href="/termeni/" class="">Termeni de utilizare</a><a href="/licente/" class="">Licențe și surse</a><a class="to-top" href="#start">Înapoi sus <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m17 11-5-5-5 5"/><path d="m17 18-5-5-5 5"/></svg></a></div></div></footer>
+ <dialog id="finder" aria-labelledby="finder-title"><div class="find-title"><h2 id="finder-title">Caută în ZenRIS</h2><button aria-label="Închide căutarea" id="sClose"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div><label class="find-field"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></svg><input type="search" autofocus id="site-q" aria-label="Ce cauți?" autocomplete="off" placeholder="Caută o funcție, o integrare sau un instrument"></label><p id="match-count" role="status"></p><div id="matches"></div></dialog>
+
+<div hidden>
+  <img loading="lazy" class="source" data-title="Fuziune PET/RM simulată" src="/assets/imagini/colormap.webp" alt="Suprapunere PET simulată în nuanțe de violet și auriu, alături de secțiunea RM T1 de referință.">
+  <img loading="lazy" class="source" data-title="Fuziune PET/RM în culori calde" src="/assets/imagini/fusion.webp" alt="Aceeași secțiune din atlas, cu harta PET simulată în roșu și galben peste anatomia RM.">
+  <img loading="lazy" class="source" data-title="Comenzile pentru serii 4D" src="/assets/imagini/fourD.webp" alt="Meniul 4D cu opțiunile de construire a seriei și de afișare a cursorului temporal. În fundal sunt două serii demonstrative statice.">
+  <img loading="lazy" class="source" data-title="Mamografie bilaterală" src="/assets/imagini/mg2.webp" alt="Cele patru incidențe sintetice CC și MLO pentru sânul drept și stâng, în grila 2 × 2.">
+  <img loading="lazy" class="source" data-title="Protocol de afișare pentru mamografie" src="/assets/imagini/mgproto.webp" alt="Dialogul de selecție a protocolului de afișare MG cu patru panouri, aplicat mamografiei demonstrative.">
+  <img loading="lazy" class="source" data-title="Sincronizarea imaginilor" src="/assets/imagini/mgsync.webp" alt="Meniul pentru sincronizarea contrastului, a paletei, a măririi și a deplasării, deschis peste mamografia sintetică.">
+  <img loading="lazy" class="source" data-title="CT cu măsurare ROI și raport de doză" src="/assets/imagini/ctroi.webp" alt="Regiune circulară cu statistici de intensitate pe un fantom toracic CT și raportul de doză demonstrativ.">
+  <img loading="lazy" class="source" data-title="Ferestre de contrast CT" src="/assets/imagini/ctmenu.webp" alt="Meniul de presetări pentru fereastra de afișare CT și raportul de doză sintetic.">
+  <img loading="lazy" class="source" data-title="Planuri MPR și modul dentar" src="/assets/imagini/ctmpr.webp" alt="Meniul MPR deschis pe un studiu CT demonstrativ, cu opțiunile pentru planuri ortogonale, oblice și Dental MPR.">
+  <img loading="lazy" class="source" data-title="Ecografie multiframe" src="/assets/imagini/us.webp" alt="Secvență ecografică sintetică cu 20 de cadre și comenzi de redare Cine în ZenView.">
+  <img loading="lazy" class="source" data-title="ECG în 12 derivații" src="/assets/imagini/ecg.webp" alt="Semnal ECG sintetic afișat pe grilă, în două grupuri de câte șase derivații.">
+  <img loading="lazy" class="source" data-title="Instrumente de măsurare ECG" src="/assets/imagini/ecgtools.webp" alt="Meniul de măsurători ECG pentru timp, amplitudine, intervale și axa QRS pe o înregistrare simulată.">
+  <img loading="lazy" class="source" data-title="Radiografie cu măsurătoare liniară" src="/assets/imagini/crline.webp" alt="Segment de măsurare pe radiografia sintetică a unui antebraț, cu scara de referință vizibilă în dreapta.">
+  <img loading="lazy" class="source" data-title="Radiografie și document PDF" src="/assets/imagini/docs.webp" alt="Radiografie toracică sintetică și raportul PDF demonstrativ, deschise în două panouri.">
+  <img loading="lazy" class="source" data-title="Raport structurat DICOM SR" src="/assets/imagini/srFull.webp" alt="Raport demonstrativ cu secțiuni pentru observații și concluzii, deschis din seria SR a studiului sintetic.">
+  <img loading="lazy" class="source" data-title="Reconstrucție curbată CPR" src="/assets/imagini/cpr2.webp" alt="Traseul portocaliu este desenat pe secțiunea axială. În dreapta jos se vede reconstrucția de-a lungul curbei pe atlasul RM.">
+  <img loading="lazy" class="source" data-title="Șase secțiuni RM consecutive" src="/assets/imagini/tiles.webp" alt="Modul Multi image afișează secțiunile 100–105 ale aceleiași serii T1 în două rânduri de câte trei.">
+  <img loading="lazy" class="source" data-title="Salvarea spațiului de lucru" src="/assets/imagini/hp.webp" alt="Meniul Hanging Protocol permite păstrarea ferestrei de contrast, a măririi și a poziției, precum și salvarea spațiului de lucru.">
+  <img loading="lazy" class="source" data-title="Două trasee ECG alăturate" src="/assets/imagini/pairclean.webp" alt="Semnalele sintetice A și B au ritmuri diferite. Ambele panouri folosesc aceeași viteză și aceeași scară de amplitudine.">
+  <img loading="lazy" class="source" data-title="Filtrarea semnalului ECG" src="/assets/imagini/hz.webp" alt="Lista frecvențelor de filtrare pentru semnalul sintetic din exemplu, de la 20 la 250 Hz.">
+  <img loading="lazy" class="source" data-title="Imprimare ECG" src="/assets/imagini/print.webp" alt="Meniul de imprimare include opțiunea dedicată ECG Print. În bara de jos este selectat filtrul de 40 Hz.">
+  <img loading="lazy" class="source" data-title="Mamografie cu marcaje CAD" src="/assets/imagini/cad.webp" alt="Cele două asteriscuri din panourile din stânga provin din raportul CAD SR demonstrativ. Pozițiile au fost alese pentru demonstrație.">
+  <img loading="lazy" class="source" data-title="Mamografie cu marcaje ascunse" src="/assets/imagini/cad4off.webp" alt="Aceleași patru proiecții sintetice după ascunderea marcajelor CAD. Raportul rămâne disponibil în lista seriilor.">
+  <img loading="lazy" class="source" data-title="Măsurarea intervalelor ECG" src="/assets/imagini/qtgood.webp" alt="Reperele de pe derivația II a traseului sintetic și valorile RR, QT și QTc afișate de ZenView.">
+</div>
+<dialog id="gallery" aria-labelledby="gal-title">
+  <div class="modal">
+    <div class="gal-bar">
+      <div class="gal-name"><span class="counter" id="gal-number"></span><h2 id="gal-title" aria-live="polite"></h2></div>
+      <button class="circle" id="zoom" aria-label="Mărește imaginea" aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="8" x2="14" y1="11" y2="11"/></svg></button>
+      <button class="circle" id="close" aria-label="Închide galeria" autofocus><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="big"><img id="large" alt=""></div>
+    <p id="gal-description"></p>
+    <div class="gal-bottom">
+      <button class="circle" data-move="-1" aria-label="Captura precedentă"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+      <div class="thumbs"></div>
+      <button class="circle" data-move="1" aria-label="Captura următoare"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+    </div>
+  </div>
+</dialog>
+<script id="frames" type="application/json">{"rm":["/assets/imagini/rm-01.webp","/assets/imagini/rm-02.webp","/assets/imagini/rm-03.webp","/assets/imagini/rm-04.webp","/assets/imagini/rm-05.webp","/assets/imagini/rm-06.webp","/assets/imagini/rm-07.webp","/assets/imagini/rm-08.webp","/assets/imagini/rm-09.webp","/assets/imagini/rm-10.webp","/assets/imagini/rm-11.webp","/assets/imagini/rm-12.webp","/assets/imagini/rm-13.webp","/assets/imagini/rm-14.webp","/assets/imagini/rm-15.webp","/assets/imagini/rm-16.webp","/assets/imagini/rm-17.webp","/assets/imagini/rm-18.webp","/assets/imagini/rm-19.webp","/assets/imagini/rm-20.webp","/assets/imagini/rm-21.webp","/assets/imagini/rm-22.webp","/assets/imagini/rm-23.webp","/assets/imagini/rm-24.webp","/assets/imagini/rm-25.webp","/assets/imagini/rm-26.webp",null,"/assets/imagini/rm-28.webp","/assets/imagini/rm-29.webp","/assets/imagini/rm-30.webp","/assets/imagini/rm-31.webp","/assets/imagini/rm-32.webp","/assets/imagini/rm-33.webp","/assets/imagini/rm-34.webp","/assets/imagini/rm-35.webp","/assets/imagini/rm-36.webp","/assets/imagini/rm-37.webp","/assets/imagini/rm-38.webp","/assets/imagini/rm-39.webp","/assets/imagini/rm-40.webp","/assets/imagini/rm-41.webp","/assets/imagini/rm-42.webp","/assets/imagini/rm-43.webp","/assets/imagini/rm-44.webp","/assets/imagini/rm-45.webp","/assets/imagini/rm-46.webp","/assets/imagini/rm-47.webp","/assets/imagini/rm-48.webp","/assets/imagini/rm-49.webp","/assets/imagini/rm-50.webp","/assets/imagini/rm-51.webp","/assets/imagini/rm-52.webp","/assets/imagini/rm-53.webp","/assets/imagini/rm-54.webp","/assets/imagini/rm-55.webp"],"us":["/assets/imagini/eco-01.webp","/assets/imagini/eco-02.webp","/assets/imagini/eco-03.webp","/assets/imagini/eco-04.webp","/assets/imagini/eco-05.webp","/assets/imagini/eco-06.webp","/assets/imagini/eco-07.webp","/assets/imagini/eco-08.webp","/assets/imagini/eco-09.webp","/assets/imagini/eco-10.webp","/assets/imagini/eco-11.webp","/assets/imagini/eco-12.webp","/assets/imagini/eco-13.webp","/assets/imagini/eco-14.webp","/assets/imagini/eco-15.webp","/assets/imagini/eco-16.webp","/assets/imagini/eco-17.webp","/assets/imagini/eco-18.webp","/assets/imagini/eco-19.webp","/assets/imagini/eco-20.webp"]}</script>
+
+
+</body>
+</html>

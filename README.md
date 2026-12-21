@@ -1,3 +1,9 @@
+# ZenRIS by ZenMD
+
+Site-ul public este în `site/`. Editează fișierele statice aici. Rulează `npm ci` și `npm run dev` pentru previzualizare. GitHub Pages publică `dist/` după validarea cu `npm run build` pe main. Formularul folosește clientul de e-mail al vizitatorului.
+
+## Versiunea Astro anterioară (arhivată, build cu npm run build:legacy)
+
 # zenris.ro — site de prezentare
 
 Site static (Astro) pentru ZenRIS: dark-first, accent albastru brand `#2563eb`, imagistică CT reală
@@ -39,3 +45,4 @@ node scripts/verify.mjs   # verificare headless: screenshots + crawl linkuri (ne
 - AI = doar dictare, asistare raport, triage. Fără claim-uri de detecție/diagnostic.
 - Conformitate afișabilă: dispozitiv medical Clasa I (ANMDMR), GDPR, găzduire UE/RO, 2FA, SSO (AD/LDAP/SAML/OIDC).
 - Fără cifre inventate; cronologiile ilustrative se marchează ca atare.
+
