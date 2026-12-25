@@ -136,3 +136,12 @@ html:has(dialog[open]){overflow:hidden}
 .p-zencare .end-links{border-color:#d6d6d6}
 @media(max-width:850px){.viewer-parent{font-size:.875rem;padding-right:10px}.viewer-parent svg{display:none}.ris-resources .wrap{justify-content:flex-start}.p-zenview .shell .chapters{gap:16px}}
 @media(max-width:650px){.p-home .demo-btn{min-width:0}.p-zenview .subline .bound{gap:10px}.ris-resources .wrap{display:grid;gap:20px}.p-zenview .shots-link{font-size:0;gap:0}.p-zenview .shots-link .icon{width:21px;height:21px}.shots-link{min-width:32px}}
+.stats-settings{background:none;border:0;color:inherit;font:inherit;cursor:pointer;padding:0}
+.stats-settings:hover,.stats-panel a{text-decoration:underline}
+.stats-panel{position:fixed;z-index:1000;bottom:16px;right:16px;width:min(420px,100% - 32px);padding:20px;border:1px solid #d5deed;border-radius:16px;background:white;color:#101f3c;box-shadow:0 6px 32px #07183330}
+.stats-panel p{margin:0 0 14px;font:400 1rem/1.5 Geist,sans-serif;color:inherit}
+.stats-panel a{color:#164bc5}
+.stats-panel div{display:flex;gap:12px}
+.stats-panel button{flex:1;background:#174ecb;color:white;border:0;border-radius:9px;padding:12px;cursor:pointer;font:550 1rem Geist,sans-serif}
+.stats-panel button:hover{background:#123d9b}
+@media print{.stats-panel,.stats-settings{display:none}}
