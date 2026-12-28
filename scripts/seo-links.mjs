@@ -1,3 +1,4 @@
+import {createHash} from 'node:crypto'
 import {readFileSync,writeFileSync} from 'node:fs'
 
 const read = path => readFileSync('dist'+path+'index.html','utf8')
@@ -26,6 +27,7 @@ function card(path,featured) {
     '<span>'+topic+(featured?' · '+date:'')+'</span><h3>'+title+'</h3></a>'
 }
 export function addReadingLinks(){
+  const version=createHash('sha256').update(readFileSync('dist/assets/lecturi.css')).digest('hex').slice(0,12)
   const latest=read('/blog/').split('id="latest">')[1]?.split('id="teme"')[0]||''
   const articles=[...new Set(Array.from(latest.matchAll(/href="\/blog\/([^/"]+)\/"/g),m=>m[1]))].slice(0,6)
   if(articles.length!==6) throw Error('Expected six latest blog articles')
@@ -37,6 +39,6 @@ export function addReadingLinks(){
       '<div class="reading-list">'+cards+'</div></div></section>'
     const html=read(path)
     if(!html.includes('</main>')||html.includes('id="lecturi"')) throw Error(path)
-    writeFileSync('dist'+path+'index.html',html.replace('</head>','<link rel="stylesheet" href="/assets/lecturi.css"></head>').replace('</main>',section+'\n</main>'))
+    writeFileSync('dist'+path+'index.html',html.replace('</head>','<link rel="stylesheet" href="/assets/lecturi.css?v='+version+'"></head>').replace('</main>',section+'\n</main>'))
   }
 }
