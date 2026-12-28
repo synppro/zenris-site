@@ -1,5 +1,8 @@
 import {cpSync,existsSync,readFileSync,rmSync,writeFileSync} from 'node:fs'
 import {fileURLToPath} from 'node:url'
+import {addReadingLinks} from './seo-links.mjs'
+import {addRelated} from './seo-related.mjs'
+import {updateSitemaps} from './seo-sitemap.mjs'
 process.chdir(fileURLToPath(new URL('../',import.meta.url)))
 if (readFileSync('site/CNAME','utf8').trim()!=='zenris.ro') throw Error('CNAME')
 rmSync('dist',{recursive:true,force:true})
@@ -21,3 +24,6 @@ for(const {1:url} of readFileSync('site/sitemap.xml','utf8').matchAll(/<loc>(.*?
   .replace('</head>','<script defer src="/assets/statistici.js"></script></head>')
  writeFileSync('dist'+file,html)
 }
+addReadingLinks()
+addRelated()
+updateSitemaps()
